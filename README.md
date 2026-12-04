@@ -1,0 +1,30 @@
+﻿# Hi, I'm Sangwoo Park — Creator of DopaBrain
+
+Building **[DopaBrain](https://dopabrain.com/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220)** — a suite of **220 free, zero-backend behavioral psychology, emotional clarity, and impulse-cooldown micro-labs** engineered in pure Vanilla JS across **12 languages** (`EN / KO / ZH / JA / ES / PT / DE / FR / RU / HI / ID / TR`).
+
+## Why Zero-Backend?
+Self-reflection, stress, burnout, relationship attachment, and high-arousal impulse checks shouldn't require creating an account or uploading private answers to a database.
+Every DopaBrain lab computes locally in your browser and exports a **1080×1920 PNG summary card** via local HTML5 Canvas (`canvas.toDataURL`).
+
+## Flagship Hubs
+- **[DopaBrain Portal](https://dopabrain.com/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220)** — Main interactive discovery hub
+- **[220 Behavioral Psychology & Wellness Labs](https://dopabrain.com/portal/tools/wellness-lab.html?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220)** — Unified interactive lab directory (`102.4 KB` core + 11 lazy locale bundles)
+- **[37 Impulse Cooldown Locks (`?mood=impulse`)](https://dopabrain.com/portal/tools/wellness-lab.html?mood=impulse&utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220)** — 90s–15m SVG circuit-breakers for Crypto FOMO, Ghosting/No-Contact urges, Doomscrolling, and Late-Night Impulse Spend
+
+## Popular Standalone Apps
+| Lab / App | Focus | Live Link |
+|---|---|---|
+| **Stress Check** | Acute vs chronic stress profile | [dopabrain.com/stress-check/](https://dopabrain.com/stress-check/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **HSP Test** | Sensory processing sensitivity | [dopabrain.com/hsp-test/](https://dopabrain.com/hsp-test/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **Future Self** | Temporal discounting & 2027 goals | [dopabrain.com/future-self/](https://dopabrain.com/future-self/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **Burnout Test** | Occupational exhaustion index | [dopabrain.com/burnout-test/](https://dopabrain.com/burnout-test/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **Attachment Style** | Relationship & boundary dynamics | [dopabrain.com/attachment-style/](https://dopabrain.com/attachment-style/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **IQ Test** | Pattern & spatial reasoning | [dopabrain.com/iq-test/](https://dopabrain.com/iq-test/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **2048 AI Coach** | Real-time strategy coach | [dopabrain.com/puzzle-2048/coach.html](https://dopabrain.com/puzzle-2048/coach.html?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **Color Blindness** | Quick color-vision screening | [dopabrain.com/color-blindness/](https://dopabrain.com/color-blindness/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+| **White Noise** | Ambient focus & sleep mixer | [dopabrain.com/white-noise/](https://dopabrain.com/white-noise/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile_220) |
+
+## Engineering Highlights
+- **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading
+- **Zero-Backend Privacy:** 100% browser-local execution, local Canvas PNG Story Cards, offline PWA support
+- **Impulse Guardrails:** 37 curated SVG `90s–15m` cooldown locks engineered to slow impulsive clicks
