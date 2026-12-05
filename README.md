@@ -27,6 +27,8 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 ## Open-Source Libraries (MIT)
 - **[`vanilla-calm-pacer`](https://github.com/swp1234/vanilla-calm-pacer)** ([Live Demo](https://dopabrain.com/vanilla-calm-pacer/)) — Zero-dependency 12-language 60s Physiological Sigh breathing pacer in Vanilla JS (accessible SVG ring, `prefers-reduced-motion`)
 - **[`vanilla-story-card-canvas`](https://github.com/swp1234/vanilla-story-card-canvas)** ([Live Demo](https://dopabrain.com/vanilla-story-card-canvas/)) — Zero-dependency 1080×1920 HTML5 Canvas Story Card generator with CJK/Latin/RTL line wrapping
+- **[`svg-impulse-cooldown`](https://github.com/swp1234/svg-impulse-cooldown)** ([Live Demo](https://dopabrain.com/svg-impulse-cooldown/)) — Zero-dependency 12-language accessible SVG countdown friction lock (90s–15m)
+- **[`vanilla-i18n-zero`](https://github.com/swp1234/vanilla-i18n-zero)** ([Live Demo](https://dopabrain.com/vanilla-i18n-zero/)) — ~2 KB `?lang=`-first static site i18n runtime with XSS-safe DOM updates
 
 ## Engineering Highlights
 - **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading
