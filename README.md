@@ -29,6 +29,8 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-story-card-canvas`](https://github.com/swp1234/vanilla-story-card-canvas)** ([Live Demo](https://dopabrain.com/vanilla-story-card-canvas/)) — Zero-dependency 1080×1920 HTML5 Canvas Story Card generator with CJK/Latin/RTL line wrapping
 - **[`svg-impulse-cooldown`](https://github.com/swp1234/svg-impulse-cooldown)** ([Live Demo](https://dopabrain.com/svg-impulse-cooldown/)) — Zero-dependency 12-language accessible SVG countdown friction lock (90s–15m)
 - **[`vanilla-i18n-zero`](https://github.com/swp1234/vanilla-i18n-zero)** ([Live Demo](https://dopabrain.com/vanilla-i18n-zero/)) — ~2 KB `?lang=`-first static site i18n runtime with XSS-safe DOM updates
+- **[`vanilla-web-audio-noise`](https://github.com/swp1234/vanilla-web-audio-noise)** ([Live Demo](https://dopabrain.com/vanilla-web-audio-noise/)) — Deterministic zero-dependency Web Audio API white, pink & brown noise buffer generator
+- **[`vanilla-sw-guard`](https://github.com/swp1234/vanilla-sw-guard)** ([Live Demo](https://dopabrain.com/vanilla-sw-guard/)) — AdSense & analytics-safe Service Worker fetch/cache guard (`GET`, same-origin, `ok`, `basic`)
 
 ## Engineering Highlights
 - **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading
