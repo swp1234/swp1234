@@ -31,6 +31,8 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-i18n-zero`](https://github.com/swp1234/vanilla-i18n-zero)** ([Live Demo](https://dopabrain.com/vanilla-i18n-zero/)) — ~2 KB `?lang=`-first static site i18n runtime with XSS-safe DOM updates
 - **[`vanilla-web-audio-noise`](https://github.com/swp1234/vanilla-web-audio-noise)** ([Live Demo](https://dopabrain.com/vanilla-web-audio-noise/)) — Deterministic zero-dependency Web Audio API white, pink & brown noise buffer generator
 - **[`vanilla-sw-guard`](https://github.com/swp1234/vanilla-sw-guard)** ([Live Demo](https://dopabrain.com/vanilla-sw-guard/)) — AdSense & analytics-safe Service Worker fetch/cache guard (`GET`, same-origin, `ok`, `basic`)
+- **[`vanilla-reading-toc`](https://github.com/swp1234/vanilla-reading-toc)** ([Live Demo](https://dopabrain.com/vanilla-reading-toc/)) — Zero-dependency sticky reading progress bar & XSS-safe (`textContent`-only) collapsible H2 Table of Contents
+- **[`vanilla-local-bookmarks`](https://github.com/swp1234/vanilla-local-bookmarks)** ([Live Demo](https://dopabrain.com/vanilla-local-bookmarks/)) — Zero-dependency `localStorage` saved-items bookmark manager with `/` search focus shortcut & `aria-live` status announcements
 
 ## Engineering Highlights
 - **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading
