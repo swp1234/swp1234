@@ -33,8 +33,10 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-sw-guard`](https://github.com/swp1234/vanilla-sw-guard)** ([Live Demo](https://dopabrain.com/vanilla-sw-guard/)) — AdSense & analytics-safe Service Worker fetch/cache guard (`GET`, same-origin, `ok`, `basic`)
 - **[`vanilla-reading-toc`](https://github.com/swp1234/vanilla-reading-toc)** ([Live Demo](https://dopabrain.com/vanilla-reading-toc/)) — Zero-dependency sticky reading progress bar & XSS-safe (`textContent`-only) collapsible H2 Table of Contents
 - **[`vanilla-local-bookmarks`](https://github.com/swp1234/vanilla-local-bookmarks)** ([Live Demo](https://dopabrain.com/vanilla-local-bookmarks/)) — Zero-dependency `localStorage` saved-items bookmark manager with `/` search focus shortcut & `aria-live` status announcements
+- **[`vanilla-share-copy-toast`](https://github.com/swp1234/vanilla-share-copy-toast)** ([Live Demo](https://dopabrain.com/vanilla-share-copy-toast/)) — Zero-dependency Web Share API + Clipboard fallback helper with accessible `aria-live="polite"` toast feedback
 
 ## Engineering Highlights
-- **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading
+- **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`163/220` core labs with full 6-language interactive parity)
+- **Technical GEO Coverage:** `49/49` active standalone web apps equipped with RSS autodiscovery and Schema.org `Organization.sameAs` authority anchors
 - **Zero-Backend Privacy:** 100% browser-local execution, local Canvas PNG Story Cards, offline PWA support
 - **Impulse Guardrails:** 37 curated SVG `90s–15m` cooldown locks engineered to slow impulsive clicks
