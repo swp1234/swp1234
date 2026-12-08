@@ -35,9 +35,11 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-local-bookmarks`](https://github.com/swp1234/vanilla-local-bookmarks)** ([Live Demo](https://dopabrain.com/vanilla-local-bookmarks/)) — Zero-dependency `localStorage` saved-items bookmark manager with `/` search focus shortcut & `aria-live` status announcements
 - **[`vanilla-share-copy-toast`](https://github.com/swp1234/vanilla-share-copy-toast)** ([Live Demo](https://dopabrain.com/vanilla-share-copy-toast/)) — Zero-dependency Web Share API + Clipboard fallback helper with accessible `aria-live="polite"` toast feedback
 - **[`vanilla-kbd-search-filter`](https://github.com/swp1234/vanilla-kbd-search-filter)** ([Live Demo](https://dopabrain.com/vanilla-kbd-search-filter/)) — Zero-dependency instant search + category chip filter with `/` shortcut, `Escape` clear & `aria-live` announcements
+- **[`cf-pages-clean-url-audit`](https://github.com/swp1234/cf-pages-clean-url-audit)** ([Live Site](https://tokenledger-8x7.pages.dev/)) — Zero-dependency static-build auditor catching `.html` canonical/sitemap/link mismatches & soft-404 risks for Cloudflare Pages Pretty URLs
+- **[`vanilla-hreflang-audit`](https://github.com/swp1234/vanilla-hreflang-audit)** ([Gist](https://gist.github.com/swp1234/75557bec0fb7562e3c8db4dd6df5d6ec)) — Zero-dependency multi-locale HTML auditor catching `hreflang` links pointing to `noindex`/404 targets, missing `x-default`, and broken reciprocity
 
 ## Engineering Highlights
-- **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`207/207 (100%)` standard & flagship labs with full 6-language `EN/KO/ZH/JA/DE/FR` interactive parity)
+- **Bundle Discipline:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`220/220 (100%)` standard & custom labs with full native 6-language `EN/KO/ZH/JA/DE/FR` interactive UX)
 - **Technical GEO Coverage:** `49/49` active standalone web apps equipped with RSS autodiscovery and Schema.org `Organization.sameAs` authority anchors + `213/213` curated blogs with localized Answer-First key takeaways
 - **Zero-Backend Privacy:** 100% browser-local execution, local Canvas PNG Story Cards, offline PWA support
 - **Impulse Guardrails:** 37 curated SVG `90s–15m` cooldown locks engineered to slow impulsive clicks
