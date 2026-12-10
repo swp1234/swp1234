@@ -37,6 +37,7 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-kbd-search-filter`](https://github.com/swp1234/vanilla-kbd-search-filter)** ([Live Demo](https://dopabrain.com/vanilla-kbd-search-filter/)) — Zero-dependency instant search + category chip filter with `/` shortcut, `Escape` clear & `aria-live` announcements
 - **[`cf-pages-clean-url-audit`](https://github.com/swp1234/cf-pages-clean-url-audit)** ([Live Demo](https://dopabrain.com/cf-pages-clean-url-audit/)) — Zero-dependency static-build auditor catching `.html` canonical/sitemap/link mismatches & soft-404 risks for Cloudflare Pages Pretty URLs
 - **[`vanilla-hreflang-audit`](https://github.com/swp1234/vanilla-hreflang-audit)** ([Live Demo](https://dopabrain.com/vanilla-hreflang-audit/)) — Zero-dependency multi-locale HTML auditor catching `hreflang` links pointing to `noindex`/404 targets, missing `x-default`, and broken reciprocity
+- **[`vanilla-ad-bounce-guard`](https://github.com/swp1234/vanilla-ad-bounce-guard)** ([Live Demo](https://dopabrain.com/vanilla-ad-bounce-guard/)) — Zero-dependency client-side AdSense guard blocking localhost (`127.0.0.1`), headless/WebDriver bots, and 0-second direct-bounce dilution
 
 ## Engineering Highlights
 - **Bundle Discipline & Scale:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`220/220` 1080×1920 Story Cards, `220/220` native 6-language `EN/KO/ZH/JA/DE/FR` interactive UX + Top 24 Labs upgraded to native 8-language including `ES/PT`, `12/12` MIT OSS Live Demos)
