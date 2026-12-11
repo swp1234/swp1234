@@ -41,7 +41,7 @@ Every DopaBrain lab computes locally in your browser and exports a **1080×1920 
 - **[`vanilla-ad-bounce-guard`](https://github.com/swp1234/vanilla-ad-bounce-guard)** ([Live Demo](https://dopabrain.com/vanilla-ad-bounce-guard/)) — Zero-dependency client-side AdSense guard blocking localhost (`127.0.0.1`), headless/WebDriver bots, and 0-second direct-bounce dilution
 
 ## Engineering Highlights
-- **Bundle Discipline & Scale:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`220/220` 1080×1920 Story Cards, `220/220` native 6-language `EN/KO/ZH/JA/DE/FR` interactive UX + 124/220 Labs upgraded to native 8-language including `ES/PT`, `14/14` MIT OSS Live Demos)
+- **Bundle Discipline & Scale:** Split a `526.8 KB` monolith down **-81% to `102.4 KB`** with dynamic per-locale JSON lazy loading (`220/220` 1080×1920 Story Cards, `220/220` native 6-language `EN/KO/ZH/JA/DE/FR` interactive UX + 144/220 Labs upgraded to native 8-language including `ES/PT`, `14/14` MIT OSS Live Demos)
 - **Technical GEO Coverage:** `49/49` active standalone web apps equipped with RSS autodiscovery and Schema.org `Organization.sameAs` authority anchors + `47/47` AdSense preconnect + curated bilingual blogs & RSS feeds
 - **Zero-Backend Privacy:** 100% browser-local execution, local Canvas PNG Story Cards, offline PWA support
 - **Impulse Guardrails:** 37 curated SVG `90s–15m` cooldown locks engineered to slow impulsive clicks
